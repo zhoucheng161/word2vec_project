@@ -5,7 +5,7 @@
 
 ## 项目结构
 word2vec/
-├── train.py # 项目主代码：语料预处理、模型训练、可视化
+├── train.py # 项目主代码：语料预处理、模型训练、可视化                            
 ├── corpus.txt # 中文训练语料
 ├── word2vec.model # 训练好的 Word2Vec 模型文件
 ├── requirement.txt # 项目依赖库列表
